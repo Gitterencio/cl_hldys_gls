@@ -1,0 +1,112 @@
+<odoo>
+    <data>
+
+         <record model="ir.ui.view" id="cl_hldys_gls.vacaciones_search_view">
+            <field name="name">cl_hldys_gls.vacaciones.view.search</field>
+            <field name="model">cl_hldys_gls.vacaciones</field>
+            <field name="arch" type="xml">
+                <search>
+                   <field name="fecha_ini" />
+                   <field name="fecha_fin" />
+                   <field name="activo" />
+                  
+                </search>
+            </field>
+        </record>
+
+
+                <record model="ir.ui.view" id="cl_hldys_gls.metas_search_view">
+            <field name="name">cl_hldys_gls.metas.view.search</field>
+            <field name="model">cl_hldys_gls.metas</field>
+            <field name="arch" type="xml">
+                <search>
+                   <field name="campania_cl" />
+                   <field name="code" />
+                   <field name="meta" />
+                </search>
+            </field>
+        </record>
+
+            <record model="ir.ui.view" id="cl_hldys_gls.sispaco_search_view">
+      <field name="name">cl_hldys_gls.sispaco.view.search</field>
+      <field name="model">cl_hldys_gls.sispaco</field>
+      <field name="arch" type="xml">
+        <search>
+          <field name="description" />
+          <field name="start_date" />
+          <field name="end_date" />
+          <field name="sispaco_check"  />
+          <field name="file" />
+          <field name="file_name" />          
+          <field name="id" />
+          <!--Definir estructura-->
+               </search>
+      
+      </field>
+
+    </record>
+
+    <record model="ir.ui.view" id="cl_hldys_gls_oportunidad_search_view_inherit">
+    <field name="name">cl_hldys_gls.oportunidad.view.search.inherit</field>
+    <field name="model">claro_oportunidades.oportunidad</field>
+    <!-- Aquí está la clave: heredar de la vista base original -->
+    <field name="inherit_id" ref="claro_oportunidades.oportunidad_search_view" />
+    <field name="arch" type="xml">
+        <!-- Inyectamos los campos específicos de este módulo después de fecha_ac_inst -->
+        <field name="fecha_ac_inst" position="after">
+            <field name="permitir_edicion" />
+            <field name="sispaco_check" />
+            <field name="sispaco" />
+        </field>
+    </field>
+</record>
+
+<!--     <record model="ir.ui.view" id="cl_hldys_gls.oportunidad_search_view">
+      <field name="name">cl_hldys_gls.oportunidad.view.search</field>
+      <field name="model">claro_oportunidades.oportunidad</field>
+      <field name="arch" type="xml">
+        <search>
+          <field name="nombre" />
+          <field name="campania" />
+          <field name="valor_plan_aq" />
+          <field name="num_cont" />
+          <field name="valor_plan_aq" />
+          <field name="num_contr" />
+          <field name="asesor" />
+          <field name="estado_venta" />
+          <field name="create_date" string="Fecha Preventa" />
+          <field name="fecha_ac_inst" />
+          <field name="permitir_edicion" />
+       
+         <field name="sispaco_check"/>
+         <field name="sispaco"/>
+
+         <field string="ID REGISTRO" name="id" />
+            <group>
+            <filter name="group_by_estado" string="Estado" context="{'group_by':'estado_venta'}" />
+            <filter name="group_by_campania" string="Campaña" context="{'group_by':'campania'}" />
+            <filter name="group_by_asesor" string="Asesor" context="{'group_by':'asesor'}" />
+
+            <separator string="Creadas Recientemente"/>
+            <filter string="Mes Actual" name="mes_actual" domain="[('create_date','&lt;=',(context_today()+relativedelta(months=1)).strftime('%%Y-%%m-01')), ('create_date','&gt;=',time.strftime('%%Y-%%m-01'))]"/>
+            <filter string="Mes Anterior" name="mes_anterior" domain="[('create_date','&gt;=',(context_today()-relativedelta(months=1)).strftime('%%Y-%%m-01')),('create_date','&lt;',time.strftime('%%Y-%%m-01'))]"/>
+    
+            
+            <separator  string="Etapa De Venta"/>
+            <filter string="Cantada" name="estado_venta" domain="[('estado_venta','=','cantada')]"/>
+            <filter string="Activa/Instalada" name="estado_venta" domain="[('estado_venta','=','activa_instalada')]"/>
+            <filter string="Caida" name="estado_venta" domain="[('estado_venta','=','caida')]"/>
+             
+
+            <separator string="Meses Recientes"/>
+            <filter string="Fecha Creacion" name="filter_creation_date" date="create_date" default_period="this_month"/>
+            <filter string="Fecha Acti/Insta" name="filter_acti_insta" date="fecha_ac_inst" default_period="this_month"/>
+
+
+          </group>
+        </search>
+      </field>
+    </record> -->
+
+    </data>
+</odoo>

@@ -1,0 +1,16 @@
+id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+cl_hldys_gls_vacaciones_lectura,cl_hldys_gls.vacaciones.lectura,model_cl_hldys_gls_vacaciones,cl_hldys_gls.group_lectura,1,0,0,0
+cl_hldys_gls_vacaciones_usuario,cl_hldys_gls.vacaciones.usuario,model_cl_hldys_gls_vacaciones,cl_hldys_gls.group_usuario,1,1,1,0
+cl_hldys_gls_vacaciones_administrador,cl_hldys_gls.vacaciones.administrador,model_cl_hldys_gls_vacaciones,cl_hldys_gls.group_administrador,1,1,1,1
+
+cl_hldys_gls_metas_lectura,cl_hldys_gls.metas.lectura,model_cl_hldys_gls_metas,cl_hldys_gls.group_lectura,1,0,0,0
+cl_hldys_gls_metas_usuario,cl_hldys_gls.metas.usuario,model_cl_hldys_gls_metas,cl_hldys_gls.group_usuario,1,1,1,1
+cl_hldys_gls_metas_administrador,cl_hldys_gls.metas.administrador,model_cl_hldys_gls_metas,cl_hldys_gls.group_administrador,1,1,1,1
+
+
+cl_hldys_gls_sispaco_base,cl_hldys_gls.sispaco.base,model_cl_hldys_gls_sispaco,base.group_user,1,0,0,0
+cl_hldys_gls_sispaco_cl_op,cl_hldys_gls.sispaco.cl_op,model_claro_oportunidades_oportunidad,cl_hldys_gls.group_sispaco_lectura,0,1,0,0
+cl_hldys_gls_sispaco_lectura,cl_hldys_gls.sispaco.lectura,model_cl_hldys_gls_sispaco,cl_hldys_gls.group_sispaco_lectura,1,0,0,0
+cl_hldys_gls_sispaco_usuario,cl_hldys_gls.sispaco.usuario,model_cl_hldys_gls_sispaco,cl_hldys_gls.group_sispaco_usuario,1,1,1,1
+cl_hldys_gls_sispaco_administrador,cl_hldys_gls.sispaco.administrador,model_cl_hldys_gls_sispaco,cl_hldys_gls.group_sispaco_administrador,1,1,1,1
+

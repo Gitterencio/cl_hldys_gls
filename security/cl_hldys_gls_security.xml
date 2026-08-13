@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <data>
+        <record model="ir.module.category" id="cl_hldys_gls.module_category_cl_hldys_gls">
+            <field name="name">CL HOLYDAYS/GOALS</field>
+            <field name="description">Ayuda a gestionar claro VACACIONES/METAS</field>
+            <field name="sequence">110</field>
+        </record>
+
+        <record model="res.groups" id="group_lectura">
+            <field name="name">Lectura</field>
+            <field name="category_id" ref="cl_hldys_gls.module_category_cl_hldys_gls" />
+            <field name="comment">LECTURA</field>
+            <field name="implied_ids" eval="[(4,ref('base.group_user'))]" />
+        </record>
+
+        <record model="res.groups" id="group_usuario">
+            <field name="name">Usuario</field>
+            <field name="category_id" ref="cl_hldys_gls.module_category_cl_hldys_gls" />
+            <field name="comment">USUARIOS</field>
+            <field name="implied_ids" eval="[(4,ref('group_lectura'))]" />
+        </record>
+
+            <record model="res.groups" id="group_administrador">
+            <field name="name">Administrador</field>
+            <field name="category_id" ref="cl_hldys_gls.module_category_cl_hldys_gls" />
+            <field name="comment">ADMINISTRADOR</field>
+            <field name="implied_ids" eval="[(4,ref('group_usuario'))]" />
+            <field name="users" eval="[(4,ref('base.user_root')),(4,ref('base.user_admin'))]" />
+        </record>
+
+     <record model="ir.module.category" id="cl_hldys_gls.module_category_cl_hldys_gls_sispaco">
+            <field name="name">CL SISPACO</field>
+            <field name="description">Ayuda a gestionar claro SISPACO CEHCK</field>
+            <field name="sequence">111</field>
+        </record>
+  <record model="res.groups" id="group_sispaco_lectura">
+            <field name="name">Lectura</field>
+            <field name="category_id" ref="cl_hldys_gls.module_category_cl_hldys_gls_sispaco" />
+            <field name="comment">LECTURA</field>
+            <field name="implied_ids" eval="[(4,ref('base.group_user'))]" />
+        </record>
+
+        <record model="res.groups" id="group_sispaco_usuario">
+            <field name="name">Usuario</field>
+            <field name="category_id" ref="cl_hldys_gls.module_category_cl_hldys_gls_sispaco" />
+            <field name="comment">USUARIOS</field>
+            <field name="implied_ids" eval="[(4,ref('group_sispaco_lectura'))]" />
+        </record>
+    <record model="res.groups" id="group_sispaco_administrador">
+            <field name="name">Administrador</field>
+            <field name="category_id" ref="cl_hldys_gls.module_category_cl_hldys_gls_sispaco" />
+            <field name="comment">ADMINISTRADOR</field>
+            <field name="implied_ids" eval="[(4,ref('group_sispaco_usuario'))]" />
+            <field name="users" eval="[(4,ref('base.user_root')),(4,ref('base.user_admin'))]" />
+        </record>
+
+    
+
+    </data>
+</odoo>

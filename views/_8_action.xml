@@ -1,0 +1,28 @@
+<odoo>
+    <data>
+        <record model="ir.actions.act_window" id="cl_hldys_gls.vacaciones_action_window">
+            <field name="name">HOLYDAYS</field>
+            <field name="res_model">cl_hldys_gls.vacaciones</field>
+            <field name="view_mode">tree</field>
+          </record>
+
+   <record model="ir.actions.act_window" id="cl_hldys_gls.metas_action_window">
+            <field name="name">GOALS</field>
+            <field name="res_model">cl_hldys_gls.metas</field>
+            <field name="view_mode">tree</field>
+          </record>
+
+           <record model="ir.actions.act_window" id="cl_hldys_gls.sispaco_action_window">
+            <field name="name">SISPACO</field>
+            <field name="res_model">cl_hldys_gls.sispaco</field>
+            <field name="view_mode">tree</field>
+          </record>
+
+       <record model="ir.actions.act_window" id="cl_hldys_gls.sispaco_check_action_window">
+            <field name="name">SISPACO CHECK</field>
+            <field name="res_model">claro_oportunidades.oportunidad</field>
+            <field name="view_mode">tree</field>
+          </record>
+
+    </data>
+</odoo>

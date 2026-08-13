@@ -1,0 +1,42 @@
+<odoo>
+    <data>
+   <!-- MENU -->
+   <menuitem name="HOLIDAYS/GOALS" 
+   id="cl_hldys_gls.menu_root" 
+   web_icon="cl_hldys_gls,static/description/icon.png" />
+
+    <!-- SUB MENUS -->
+     <menuitem name="HOLYDAYS" sequence="10" 
+    id="cl_hldys_gls.vacaciones_root_menu" 
+    parent="cl_hldys_gls.menu_root"
+    action="cl_hldys_gls.vacaciones_action_window" />
+
+    <menuitem name="GOALS" sequence="20" 
+    id="cl_hldys_gls.metas_root_menu" 
+    parent="cl_hldys_gls.menu_root"
+    action="cl_hldys_gls.metas_action_window"
+    groups="group_administrador"
+     />
+
+<menuitem name="SISPACO/SISPACO CHECK" 
+   id="cl_hldys_gls.menu2_root" 
+   web_icon="cl_hldys_gls,static/description/icon.png" 
+   groups="group_sispaco_lectura"/>
+ 
+  <menuitem name="SISPACO" sequence="10" 
+    id="cl_hldys_gls.sispaco_root_menu" 
+    parent="cl_hldys_gls.menu2_root"
+    action="cl_hldys_gls.sispaco_action_window"
+    
+     />
+
+  <menuitem name="SISPACO CHECK" sequence="20" 
+    id="cl_hldys_gls.sispaco_check_root_menu" 
+    parent="cl_hldys_gls.menu2_root"
+    action="cl_hldys_gls.sispaco_check_action_window"
+
+     />
+
+    </data>
+</odoo>
+

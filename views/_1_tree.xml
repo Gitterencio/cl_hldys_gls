@@ -1,0 +1,76 @@
+<odoo>
+    <data>
+
+        <record model="ir.ui.view" id="cl_hldys_gls.vacaciones_list_view">
+            <field name="name">cl_hldys_gls.vacaciones.view.tree</field>
+            <field name="model">cl_hldys_gls.vacaciones</field>
+            <field name="arch" type="xml">
+                <tree editable="top">
+                   <field name="fecha_ini" />
+                   <field name="fecha_fin" />
+                   <field name="activo" widget="toggle"/>
+                </tree>
+            </field>
+        </record>
+
+
+        <record model="ir.ui.view" id="cl_hldys_gls.metas_list_view">
+            <field name="name">cl_hldys_gls.metas.view.tree</field>
+            <field name="model">cl_hldys_gls.metas</field>
+            <field name="arch" type="xml">
+                <tree editable="top">
+                   <field name="campania_cl" />
+                   <field name="code" />
+                   <field name="meta" />
+                </tree>
+            </field>
+        </record>
+
+
+
+    <record model="ir.ui.view" id="cl_hldys_gls.sispaco_list_view">
+      <field name="name">cl_hldys_gls.sispaco.view.tree</field>
+      <field name="model">cl_hldys_gls.sispaco</field>
+      <field name="arch" type="xml">
+        <tree  editable="top">
+          <field name="description" />
+          <field name="start_date" options="{'related_end_date': 'end_date'}"  widget="daterange"  class="oe_inline"/>
+          <field name="end_date" options="{'related_start_date': 'start_date'}" widget="daterange"  class="oe_inline"/>
+          <field name="sispaco_check" widget="boolean_toggle" />
+          <field name="file" filename="file_name"  widget="binary"/>
+          <field name="file_name" invisible="1"/>          
+          <field name="id" />
+          <!--Definir estructura-->
+               </tree>
+      
+      </field>
+    </record>
+
+    <record model="ir.ui.view" id="cl_hldys_gls.oportunidad_list_view">
+      <field name="name">cl_hldys_gls.oportunidad.view.tree</field>
+      <field name="model">claro_oportunidades.oportunidad</field>
+      <field name="arch" type="xml">
+        <tree create="0" editable="top">
+           <field name="sispaco_check" widget="boolean_toggle"/>
+         <field name="sispaco" options="{ &quot;no_create&quot;: True}"/>
+          <field name="nombre" readonly="1"/>
+          <field name="campania" readonly="1"/>
+          <field name="valor_plan_aq" optional="hide" readonly="1"/>
+          <field name="num_cont" optional="hide" readonly="1"/>
+          <field name="valor_plan_aq" optional="hide" readonly="1"/>
+          <field name="num_contr" optional="hide" readonly="1"/>
+          <field name="asesor" readonly="1" options="{ &quot;no_open&quot;: True}"/>
+          <field name="estado_venta" readonly="1"/>
+          <field string="Fecha Preventa" optional="hide" name="create_date" readonly="1"/>
+          <field name="fecha_ac_inst" readonly="1"/>
+          <field name="permitir_edicion" widget="boolean_toggle"/>
+          <field name="id" optional="hide"/>
+      
+        </tree>
+      </field>
+    </record>
+
+
+    </data>
+</odoo>
+   
